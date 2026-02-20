@@ -1,0 +1,21 @@
+.plans-section {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.plans-section h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.plans-sub {
+  color: #94a3b8;
+  margin-bottom: 40px;
+}
+
+.plans-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}

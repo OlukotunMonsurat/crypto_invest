@@ -1,0 +1,44 @@
+.plan-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  padding: 30px;
+  border-radius: 16px;
+  width: 260px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: left;
+  position: relative;
+}
+
+.plan-card h3 {
+  margin-bottom: 20px;
+}
+
+.plan-card p {
+  margin-bottom: 10px;
+  color: #cbd5e1;
+}
+
+.plan-btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #22c55e;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: white;
+}
+
+.highlight {
+  border: 1px solid #22c55e;
+  transform: scale(1.05);
+}
+
+.popular {
+  position: absolute;
+  top: -12px;
+  right: 20px;
+  background: #22c55e;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+}
